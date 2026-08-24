@@ -43,7 +43,7 @@ Building things at the intersection of software development and AI.
 <div align="center">
 
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=sa3douk&theme=dark&hide_border=true)
+[![GitHub Streak](https://streak-stats.demolab.com/?user=DenverCoder1&theme=dark)](https://git.io/streak-stats)
 
 
 </div>
