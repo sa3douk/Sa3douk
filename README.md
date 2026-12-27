@@ -8,7 +8,7 @@ Building things at the intersection of software development and AI.
 [![Telegram](https://img.shields.io/badge/Telegram-000000?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Sa3douk)
 [![Instagram](https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/sa3douk)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/sa3douk)
-[![Gmail](https://img.shields.io/badge/-%20Sa3douk%40gmail.com-000000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Sa3douk@gmail.com)
+[![Gmail](https://img.shields.io/badge/Sa3douk%40gmail.com-000000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Sa3douk@gmail.com)
 
 ---
 
