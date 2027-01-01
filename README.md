@@ -24,11 +24,6 @@ Building things at the intersection of software development and AI.
 
   Currently learning: **HTML**
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=cpp,html,github&theme=dark" alt="Skills" />
-
-</div>
 
 ### GITHUB STATS
 
