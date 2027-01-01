@@ -12,14 +12,6 @@ Building things at the intersection of software development and AI.
 
 ---
 
-### ABOUT
-
-🎓 Studying Computer Science at **MSA University**, Egypt
-
-🧠 Focused on **AI** and building practical software projects
-
-🌱 Currently exploring how AI can be applied in real-world development
-
 ### TECH & TOOLS
 
 <div align="center">
